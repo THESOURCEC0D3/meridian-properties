@@ -24,8 +24,6 @@ export interface Agent {
   /** Monogram fallback until real headshots are supplied. */
   initials: string;
   specialisation: string;
-  /** Professional credential — the signal a fraud-cautious buyer looks for. */
-  credential: string;
   yearsExperience: number;
   bio: string;
 }
@@ -56,12 +54,11 @@ export const agents: Agent[] = [
     id: "agent-1",
     name: "Adaeze Nwachukwu",
     role: "Head of Residential Sales",
-    phone: "2348031234567",
-    whatsapp: "2348031234567",
-    phoneDisplay: "0803 123 4567",
+    phone: "2348065429005",
+    whatsapp: "2348065429005",
+    phoneDisplay: "0806 542 9005",
     initials: "AN",
     specialisation: "GRA & Peter Odili Road",
-    credential: "NIESV Associate · ESVARBON Registered",
     yearsExperience: 11,
     bio: "Adaeze handles residential sales and rentals across GRA Phases 1–3 and Peter Odili Road. She personally reviews the title documents on every listing she takes on, and has walked away from more mandates than she has accepted.",
   },
@@ -69,12 +66,11 @@ export const agents: Agent[] = [
     id: "agent-2",
     name: "Emeka Briggs",
     role: "Residential Sales & Lettings",
-    phone: "2348052345678",
-    whatsapp: "2348052345678",
-    phoneDisplay: "0805 234 5678",
+    phone: "2348065429005",
+    whatsapp: "2348065429005",
+    phoneDisplay: "0806 542 9005",
     initials: "EB",
     specialisation: "Woji, Eliozu & Ada George",
-    credential: "NIESV Associate",
     yearsExperience: 8,
     bio: "Emeka covers mid-market homes and rentals across Woji, Eliozu, and Ada George. He grew up in Woji and will tell you plainly which streets flood in July — including on properties he is trying to let.",
   },
@@ -82,12 +78,11 @@ export const agents: Agent[] = [
     id: "agent-3",
     name: "Tamuno Georgewill",
     role: "Commercial & Investment",
-    phone: "2348069876543",
-    whatsapp: "2348069876543",
-    phoneDisplay: "0806 987 6543",
+    phone: "2348065429005",
+    whatsapp: "2348065429005",
+    phoneDisplay: "0806 542 9005",
     initials: "TG",
     specialisation: "Trans-Amadi & Investment Properties",
-    credential: "NIESV Member · ESVARBON Registered",
     yearsExperience: 14,
     bio: "Tamuno focuses on investment-grade and commercial property across Trans-Amadi and Rumuola, working with oil-services firms, developers, and diaspora investors. He handles the yield analysis himself.",
   },

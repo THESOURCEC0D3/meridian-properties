@@ -17,14 +17,14 @@ const contactDetails = [
   {
     icon: Phone,
     label: "Phone",
-    value: "0800 000 0000",
-    href: "tel:+2340000000000",
+    value: "0806 542 9005",
+    href: "tel:+2348065429005",
   },
   {
     icon: MessageCircle,
     label: "WhatsApp",
-    value: "0800 000 0000",
-    href: "https://wa.me/2340000000000",
+    value: "0806 542 9005",
+    href: "https://wa.me/2348065429005",
   },
   {
     icon: Mail,
@@ -85,7 +85,7 @@ export default function ContactInfo() {
 
         <div className="mt-6 pt-6 border-t border-slate-100">
           <WhatsAppButton
-            phone="2340000000000"
+            phone="2348065429005"
             message="Hello, I would like to speak with an agent at Meridian Properties."
             label="WhatsApp Us"
             className="w-full"

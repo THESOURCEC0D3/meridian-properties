@@ -28,27 +28,16 @@ export const siteConfig = {
   },
 
   /** E.164 digits without the leading "+", as required by wa.me links. */
-  whatsapp: "2340000000000",
+  whatsapp: "2348065429005",
   /** Same number in E.164 for tel: links. */
-  phoneE164: "+2340000000000",
+  phoneE164: "+2348065429005",
   /** Human-readable form for display. */
-  phoneDisplay: "0800 000 0000",
+  phoneDisplay: "0806 542 9005",
   email: "info@meridianpropertiesng.com",
 
   officeHours: {
     weekdays: "Mon — Fri: 8am — 6pm",
     saturday: "Saturday: 9am — 4pm",
-  },
-
-  /**
-   * Registration details. A CAC number and professional body membership are the
-   * two credentials a fraud-cautious Nigerian buyer actually checks, and the
-   * site previously claimed trustworthiness without showing either.
-   */
-  credentials: {
-    rcNumber: "RC 1482093",
-    niesv: "NIESV Member — Rivers State Branch",
-    esvarbon: "ESVARBON Registered",
   },
 } as const;
 
@@ -56,12 +45,17 @@ export const siteConfig = {
 export const formattedAddress = `${siteConfig.address.street}, ${siteConfig.address.area}, ${siteConfig.address.city}, ${siteConfig.address.region}`;
 
 /**
- * Canonical origin, used by metadataBase, the sitemap, robots, and JSON-LD.
- * Set SITE_URL in the deployment environment; falls back to localhost for dev
- * so every absolute-URL feature works without configuration.
+ * Canonical origin, used by metadataBase, the sitemap, robots, JSON-LD, and
+ * the listing links inside pre-filled WhatsApp messages.
+ *
+ * NEXT_PUBLIC_ prefix: Next only exposes prefixed env vars to code that runs in
+ * the browser. The old SITE_URL was invisible to client components such as
+ * PropertyCard, so their WhatsApp messages always fell back to localhost.
+ * The fallback is the live deployment, so a missing env var can never leak a
+ * dev URL into a message a visitor sends.
  */
 export const siteUrl = (
-  process.env.SITE_URL ?? "http://localhost:3000"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://meridian-properties-mu.vercel.app"
 ).replace(/\/$/, "");
 
 /**
@@ -69,7 +63,7 @@ export const siteUrl = (
  *
  * `phone` is annotated `string` rather than left to inference: because
  * `siteConfig` is `as const`, an inferred default would type the parameter as
- * the literal "2340000000000" and reject every real agent number.
+ * the literal "2348065429005" and reject every real agent number.
  */
 export function whatsappLink(
   message: string,

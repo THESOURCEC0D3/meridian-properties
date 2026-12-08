@@ -5,7 +5,6 @@ import {
   Phone,
   Mail,
   MessageCircle,
-  BadgeCheck,
 } from "lucide-react";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
 import { formattedAddress, siteConfig } from "@/lib/config/site";
@@ -144,39 +143,6 @@ export default function Footer() {
               </li>
             </ul>
 
-            {/* Registration and professional body membership. These replaced
-                three self-asserted claims ("Verified title documents",
-                "Transparent, all-in pricing", "Honest local guidance") that
-                repeated the positioning without evidencing it. A CAC number and
-                an NIESV membership are checkable; adjectives are not. */}
-            <div className="mt-6 pt-6 border-t border-slate-700">
-              <p className="text-xs text-slate-400 mb-2 font-medium uppercase tracking-wider">
-                Registered &amp; Regulated
-              </p>
-              <ul className="flex flex-col gap-1.5">
-                <li className="text-xs text-slate-300 flex items-start gap-1.5">
-                  <BadgeCheck
-                    className="w-3.5 h-3.5 text-green-400 shrink-0 mt-px"
-                    aria-hidden="true"
-                  />
-                  CAC {siteConfig.credentials.rcNumber}
-                </li>
-                <li className="text-xs text-slate-300 flex items-start gap-1.5">
-                  <BadgeCheck
-                    className="w-3.5 h-3.5 text-green-400 shrink-0 mt-px"
-                    aria-hidden="true"
-                  />
-                  {siteConfig.credentials.niesv}
-                </li>
-                <li className="text-xs text-slate-300 flex items-start gap-1.5">
-                  <BadgeCheck
-                    className="w-3.5 h-3.5 text-green-400 shrink-0 mt-px"
-                    aria-hidden="true"
-                  />
-                  {siteConfig.credentials.esvarbon}
-                </li>
-              </ul>
-            </div>
           </div>
 
         </div>
@@ -185,9 +151,23 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-slate-500 text-xs">
-            © {currentYear} {siteConfig.name}. All rights reserved.
-          </p>
+          <div className="flex flex-col items-center sm:items-start gap-1 text-center sm:text-left">
+            <p className="text-slate-500 text-xs">
+              © {currentYear} {siteConfig.name}. All rights reserved.
+            </p>
+            <p className="text-slate-500 text-xs">
+              A fictional brand built as a portfolio project. Designed and built by{" "}
+              <a
+                href="https://jonathanprecious.com.ng"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-slate-400 underline underline-offset-2 hover:text-white transition-colors"
+              >
+                Jonathan Precious
+              </a>
+              .
+            </p>
+          </div>
           <p className="text-slate-500 text-xs">{formattedAddress}</p>
         </div>
       </div>

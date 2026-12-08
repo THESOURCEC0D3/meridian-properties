@@ -46,7 +46,7 @@ export default function CTABanner() {
               </Link>
             </Button>
             <WhatsAppButton
-              phone="2340000000000"
+              phone="2348065429005"
               message="Hello, I am ready to find a property in Port Harcourt. Can an agent assist me?"
               label="WhatsApp an Agent"
               size="lg"
@@ -62,10 +62,10 @@ export default function CTABanner() {
             <p className="text-slate-400 text-sm">
               Prefer to call?{" "}
               <a
-                href="tel:+2340000000000"
+                href="tel:+2348065429005"
                 className="text-white font-semibold hover:text-blue-400 transition-colors"
               >
-                0800 000 0000
+                0806 542 9005
               </a>
             </p>
           </div>

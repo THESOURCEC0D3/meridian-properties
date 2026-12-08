@@ -1,4 +1,4 @@
-import { MapPin, Phone, BadgeCheck } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
 import Section from "@/components/shared/Section";
 import SectionHeader from "@/components/shared/SectionHeader";
@@ -39,16 +39,9 @@ export default function AgentSection() {
               {agent.role}
             </p>
 
-            <p className="text-xs text-slate-600 flex items-center justify-center gap-1 mb-1">
+            <p className="text-xs text-slate-600 flex items-center justify-center gap-1 mb-4">
               <MapPin className="w-3 h-3 shrink-0" aria-hidden="true" />
               {agent.specialisation}
-            </p>
-            <p className="text-xs text-slate-600 flex items-center justify-center gap-1 mb-4">
-              <BadgeCheck
-                className="w-3 h-3 text-green-600 shrink-0"
-                aria-hidden="true"
-              />
-              {agent.credential}
             </p>
 
             <div className="border-t border-slate-100 pt-4 mb-4 flex-1">

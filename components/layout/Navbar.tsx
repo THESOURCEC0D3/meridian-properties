@@ -115,7 +115,7 @@ export default function Navbar() {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
             <WhatsAppButton
-              phone="2340000000000"
+              phone="2348065429005"
               message="Hello, I would like to enquire about a property at Meridian Properties."
               label="WhatsApp Us"
               size="sm"
@@ -164,7 +164,7 @@ export default function Navbar() {
             </Link>
           ))}
           <WhatsAppButton
-            phone="2340000000000"
+            phone="2348065429005"
             message="Hello, I would like to enquire about a property at Meridian Properties."
             label="WhatsApp Us"
             size="sm"

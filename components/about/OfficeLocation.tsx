@@ -82,7 +82,7 @@ export default function OfficeLocation() {
                   during office hours.
                 </p>
                 <WhatsAppButton
-                  phone="2340000000000"
+                  phone="2348065429005"
                   message="Hello, I would like to visit your office or speak with an agent. When is a good time?"
                   label="WhatsApp Us"
                   className="w-full"

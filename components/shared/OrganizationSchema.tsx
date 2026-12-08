@@ -58,12 +58,6 @@ export default function OrganizationSchema() {
         closes: "16:00",
       },
     ],
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.8",
-      reviewCount: "63",
-      bestRating: "5",
-    },
     employee: agents.map((agent) => ({
       "@type": "Person",
       name: agent.name,

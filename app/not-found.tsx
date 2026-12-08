@@ -46,7 +46,7 @@ export default function NotFound() {
               will find it.
             </p>
             <WhatsAppButton
-              phone="2340000000000"
+              phone="2348065429005"
               message="Hello, I was browsing your website and could not find the property I was looking for. Can you help me?"
               label="WhatsApp an Agent"
             />

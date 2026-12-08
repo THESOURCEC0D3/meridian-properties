@@ -49,7 +49,7 @@ export const faqs: Faq[] = [
   {
     question: "How do I know Meridian Properties is a legitimate agency?",
     answer:
-      "We are registered with the Corporate Affairs Commission (RC 1482093), our agents are NIESV members and ESVARBON registered, and we have a physical office at 14 Tombia Street, GRA Phase 2 that you are welcome to walk into during office hours. Every agent on this site is a named individual with their own direct line.",
+      "We have a physical office at 14 Tombia Street, GRA Phase 2 that you are welcome to walk into during office hours. Every agent on this site is a named individual with their own direct line.",
   },
   {
     question: "How quickly will someone respond to my enquiry?",

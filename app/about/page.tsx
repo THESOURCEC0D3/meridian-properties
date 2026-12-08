@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About Meridian Properties NG",
     description:
-      "A Port Harcourt property agency built on verified titles and transparent, all-in pricing. CAC registered, NIESV member agents.",
+      "A Port Harcourt property agency built on verified titles and transparent, all-in pricing.",
     url: "/about",
   },
 };

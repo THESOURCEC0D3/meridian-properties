@@ -29,7 +29,6 @@ import {
   CheckCircle,
   Phone,
   MessageCircle,
-  BadgeCheck,
 } from "lucide-react";
 
 interface PropertyPageProps {
@@ -269,9 +268,21 @@ export default async function PropertyPage({ params }: PropertyPageProps) {
               <h2 className="text-lg font-semibold text-slate-900 mb-1">
                 Location
               </h2>
+              {/* The embed's own "Maps" link lives inside Google's cross-origin
+                  iframe and resolved to about:invalid; the page cannot reach in
+                  and fix it. This line is a working way out instead, using
+                  Google's documented Maps URL scheme (no API key). */}
               <p className="text-sm text-slate-600 mb-4 flex items-center gap-1.5">
                 <MapPin className="w-4 h-4 shrink-0" aria-hidden="true" />
-                {property.location}
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(property.location)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-blue-700 hover:underline underline-offset-2 transition-colors"
+                >
+                  {property.location}
+                  <span className="sr-only"> on Google Maps (opens in a new tab)</span>
+                </a>
               </p>
               <LocationMap
                 query={property.location}
@@ -418,13 +429,6 @@ export default async function PropertyPage({ params }: PropertyPageProps) {
                     <p className="text-blue-700 text-sm">{agent.role}</p>
                     <p className="text-xs text-slate-600 mt-0.5">
                       {agent.specialisation}
-                    </p>
-                    <p className="text-xs text-slate-600 mt-1 flex items-center gap-1">
-                      <BadgeCheck
-                        className="w-3.5 h-3.5 text-green-600 shrink-0"
-                        aria-hidden="true"
-                      />
-                      {agent.credential}
                     </p>
                     <p className="text-sm text-slate-600 leading-relaxed mt-3">
                       {agent.bio}

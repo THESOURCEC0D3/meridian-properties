@@ -1,4 +1,4 @@
-import { Star, Quote } from "lucide-react";
+import { Quote } from "lucide-react";
 import Section from "@/components/shared/Section";
 import SectionHeader from "@/components/shared/SectionHeader";
 
@@ -51,19 +51,10 @@ export default function Testimonials() {
         description="Three recent transactions, in our clients' own words — including the deal we told a buyer to walk away from."
       />
 
-      {/* Aggregate rating — a single number carries more weight than any
-          individual quote, because it implies a volume that cannot be staged. */}
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-10">
-        <div className="flex items-center gap-1" aria-hidden="true">
-          {[0, 1, 2, 3, 4].map((i) => (
-            <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-          ))}
-        </div>
-        <p className="text-slate-700 text-sm">
-          <span className="font-bold text-slate-900">4.8 out of 5</span> from{" "}
-          <span className="font-semibold">63 Google reviews</span>
-        </p>
-      </div>
+      {/* Portfolio project: these quotes are illustrative, not real clients. */}
+      <p className="-mt-8 mb-10 text-center text-xs font-medium uppercase tracking-wider text-slate-400">
+        Sample content
+      </p>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {testimonials.map((t) => (

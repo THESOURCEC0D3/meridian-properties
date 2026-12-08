@@ -84,7 +84,7 @@ export default function ContactForm() {
         `Message: ${formData.message || "No additional message"}`,
     );
 
-    const url = `https://wa.me/2340000000000?text=${whatsappMessage}`;
+    const url = `https://wa.me/2348065429005?text=${whatsappMessage}`;
     setWhatsappUrl(url);
 
     // Opened synchronously inside the submit handler so the browser still
@@ -131,9 +131,9 @@ export default function ContactForm() {
             </a>
           </Button>
           <Button asChild variant="outline">
-            <a href="tel:+2340000000000">
+            <a href="tel:+2348065429005">
               <Phone className="w-4 h-4 mr-2" />
-              Call 0800 000 0000
+              Call 0806 542 9005
             </a>
           </Button>
         </div>
@@ -162,7 +162,7 @@ export default function ContactForm() {
         </p>
         <p className="text-slate-500 text-sm mb-8">
           If WhatsApp did not open automatically, message us directly on{" "}
-          <span className="font-semibold text-slate-700">0800 000 0000</span>.
+          <span className="font-semibold text-slate-700">0806 542 9005</span>.
         </p>
         <Button onClick={handleReset} variant="outline">
           Send Another Enquiry

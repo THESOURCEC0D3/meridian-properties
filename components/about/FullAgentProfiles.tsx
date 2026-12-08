@@ -1,4 +1,4 @@
-import { Phone, MapPin, BadgeCheck, Briefcase } from "lucide-react";
+import { Phone, MapPin, Briefcase } from "lucide-react";
 import WhatsAppButton from "@/components/shared/WhatsAppButton";
 import { Button } from "@/components/ui/button";
 import { agents } from "@/lib/data/properties";
@@ -50,13 +50,6 @@ export default function FullAgentProfiles() {
                   <p className="text-sm text-slate-600 flex items-center gap-1.5">
                     <MapPin className="w-4 h-4 shrink-0" aria-hidden="true" />
                     Specialises in: {agent.specialisation}
-                  </p>
-                  <p className="text-sm text-slate-600 flex items-center gap-1.5">
-                    <BadgeCheck
-                      className="w-4 h-4 text-green-600 shrink-0"
-                      aria-hidden="true"
-                    />
-                    {agent.credential}
                   </p>
                   <p className="text-sm text-slate-600 flex items-center gap-1.5">
                     <Briefcase className="w-4 h-4 shrink-0" aria-hidden="true" />

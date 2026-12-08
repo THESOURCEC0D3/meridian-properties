@@ -20,6 +20,10 @@ export default function StatsBar() {
   return (
     <div className="bg-slate-800 border-t border-slate-700/50">
       <Reveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        {/* Portfolio project: these figures are illustrative, not real results. */}
+        <p className="mb-3 text-[11px] font-medium uppercase tracking-wider text-slate-400">
+          Sample content
+        </p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {stats.map((stat) => (
             <div key={stat.label} className="flex items-center gap-3">
