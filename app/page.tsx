@@ -22,13 +22,10 @@ export default function HomePage() {
   return (
     <div className="min-h-screen">
       <HeroSection />
-      <StatsBar />
       <FeaturedProperties />
       <BrowseByArea />
       <WhyChooseUs />
       <HowItWorks />
-      <Testimonials />
-      <AgentSection />
       <FaqSection />
       <CTABanner />
     </div>
