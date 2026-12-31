@@ -50,8 +50,11 @@ export default function HeroSearch() {
           >
             I&apos;m looking to
           </label>
+          {/* text-slate-900 is explicit because the hero <section> sets
+              text-white, and the trigger has no colour of its own, so it
+              inherited white text onto this white card. */}
           <Select value={type} onValueChange={setType}>
-            <SelectTrigger id="hero-search-type" className="w-full">
+            <SelectTrigger id="hero-search-type" className="w-full text-slate-900">
               <SelectValue placeholder="Any type" />
             </SelectTrigger>
             <SelectContent>
@@ -72,7 +75,7 @@ export default function HeroSearch() {
             Area
           </label>
           <Select value={area} onValueChange={setArea}>
-            <SelectTrigger id="hero-search-area" className="w-full">
+            <SelectTrigger id="hero-search-area" className="w-full text-slate-900">
               <SelectValue placeholder="All areas" />
             </SelectTrigger>
             <SelectContent>
